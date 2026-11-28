@@ -1,0 +1,9 @@
+{
+  "training_episodes": 1200,
+  "validation_episodes": 80,
+  "evaluation_episodes": 100,
+  "steps_per_episode": 100,
+  "seed": 7,
+  "evaluation_seed_start": 60007,
+  "validation_seed_start": 30007
+}
